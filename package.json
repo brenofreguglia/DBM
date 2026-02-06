@@ -1,0 +1,13 @@
+{
+  "name": "dbm-evento-backend",
+  "version": "1.0.0",
+  "description": "Backend simples para controle de horas do evento DBM",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.2",
+    "express": "^4.19.2"
+  }
+}
